@@ -20,16 +20,23 @@ function renderHome() {
   const list = document.getElementById("tools");
   if (!list) return;
   const progress = loadProgress();
+  let done = 0;
   list.innerHTML = ARTICLES.map(a => {
     const p = progress[a.id];
-    const badge = p ? `<span class="badge done">✓ Quiz ${p.score}/${p.total}</span>` : "";
+    if (p) done++;
+    const badge = p ? `<span class="badge done">✓ Quiz ${p.score}/${p.total}</span>` : `<span class="badge">${a.minutes} min</span>`;
     return `
-      <li>
-        <span class="unit">Unit ${a.unit} · ${esc(a.topic)}</span> ${badge}
-        <a href="article.html?id=${a.id}">${esc(a.title)}</a>
-        <p>${esc(a.helps)}</p>
+      <li class="tool">
+        <span class="unit-badge">${a.unit}</span>
+        <div>
+          <div class="tool-meta"><span class="unit">${esc(a.topic)}</span>${badge}</div>
+          <a href="article.html?id=${a.id}">${esc(a.title)}</a>
+          <p>${esc(a.helps)}</p>
+        </div>
       </li>`;
   }).join("");
+  document.getElementById("progressFill").style.width = (done / ARTICLES.length * 100) + "%";
+  document.getElementById("progressText").textContent = `${done} of ${ARTICLES.length} quizzes done`;
 }
 
 /* --------------------------- ARTICLE PAGE -------------------------- */

@@ -24,53 +24,83 @@
 
 <main class="wrap home">
 
-  <!-- ===== THE PROBLEM ===== -->
-  <section class="block problem">
+  <section class="intro">
     <h1>Statistics Theory Library</h1>
-    <div class="kicker">The problem</div>
-    <dl class="qa">
-      <dt>The problem</dt>
-      <dd>I am struggling to grasp the theoretical concepts that connect to calculations I am doing in my statistics class.</dd>
-      <dt>How I know it's real</dt>
-      <dd>I know it is real because on our exams I have scored well on long response problems where calculations are needed but have not scored well on the multiple-choice problems where theory is most important.</dd>
-      <dt>What "fixed" looks like</dt>
-      <dd>This site will fix the problem because it is hyper focusing on helping me better understand statistical theory. This will allow me to do better on exams as I have a fuller understanding of the theory behind the calculations.</dd>
-    </dl>
+    <p class="tagline">Business stories that explain the theory behind the formulas in my statistics class.</p>
   </section>
 
-  <!-- ===== MY TOOLS ===== -->
-  <section class="block" id="tools-section">
-    <div class="kicker">My tools</div>
-    <h2>One article per unit</h2>
-    <p class="sub">Each article explains one unit's theory through a business story, then ends with common misconceptions and a concept quiz.</p>
-    <ol class="tools" id="tools"></ol>
+  <!-- ===== 01 THE PROBLEM ===== -->
+  <section class="block">
+    <div class="section-head"><span class="num">01</span><h2>The problem</h2></div>
+    <div class="problem-panel">
+      <div class="qa-item">
+        <h3>The problem</h3>
+        <p>I am struggling to grasp the theoretical concepts that connect to calculations I am doing in my statistics class.</p>
+      </div>
+      <div class="qa-item">
+        <h3>How I know it's real</h3>
+        <p>I know it is real because on our exams I have scored well on long response problems where calculations are needed but have not scored well on the multiple-choice problems where theory is most important.</p>
+      </div>
+      <div class="qa-item">
+        <h3>What "fixed" looks like</h3>
+        <p>This site will fix the problem because it is hyper focusing on helping me better understand statistical theory. This will allow me to do better on exams as I have a fuller understanding of the theory behind the calculations.</p>
+      </div>
+    </div>
+  </section>
 
-    <h2>Simulations</h2>
-    <ul class="tools">
-      <li>
-        <a href="article.html?id=sampling-distributions#widget">Central Limit Theorem simulation</a>
-        <p>Watching sample means pile up into a bell curve makes the CLT something I've seen happen instead of a rule I memorized.</p>
+  <!-- ===== 02 MY TOOLS ===== -->
+  <section class="block" id="tools-section">
+    <div class="section-head"><span class="num">02</span><h2>My tools</h2></div>
+    <div class="sub-head">
+      <h3>One article per unit</h3>
+      <div class="progress-bar">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <span id="progressText"></span>
+      </div>
+    </div>
+    <p class="sub">Each article explains one unit's theory through a business story, then ends with common misconceptions and a concept quiz.</p>
+    <ol class="tool-grid" id="tools"></ol>
+
+    <div class="sub-head"><h3>Simulations</h3></div>
+    <ul class="tool-grid two">
+      <li class="tool">
+        <span class="unit-badge sim-badge" aria-hidden="true">CLT</span>
+        <div>
+          <a href="article.html?id=sampling-distributions#widget">Central Limit Theorem simulation</a>
+          <p>Watching sample means pile up into a bell curve makes the CLT something I've seen happen instead of a rule I memorized.</p>
+        </div>
       </li>
-      <li>
-        <a href="article.html?id=confidence-intervals#widget">Confidence interval simulation</a>
-        <p>Seeing about 95 of every 100 intervals catch the true value shows what "95% confident" actually means.</p>
+      <li class="tool">
+        <span class="unit-badge sim-badge" aria-hidden="true">CI</span>
+        <div>
+          <a href="article.html?id=confidence-intervals#widget">Confidence interval simulation</a>
+          <p>Seeing about 95 of every 100 intervals catch the true value shows what "95% confident" actually means.</p>
+        </div>
       </li>
     </ul>
   </section>
 
-  <!-- ===== DID IT WORK? ===== -->
+  <!-- ===== 03 DID IT WORK? ===== -->
   <section class="block">
-    <div class="kicker">Did it work?</div>
-    <dl class="qa">
-      <dt>How I used it</dt>
-      <dd>I used it over the break to help strengthen my understanding of statistical theory in the units we are currently studying.</dd>
-      <dt>Did it fix the problem? How do I know</dt>
-      <dd>I believe it is fixing the problem. We haven't had a quiz or exam in class since I started using it, so I can't point to a grade yet, but the quizzes on the site have boosted my confidence, and I am able to engage more with the in-class content because I understand the theory better.</dd>
-      <dt>Tested by Aiden, and what I changed</dt>
-      <dd>I changed the layout of my home page because he said there were too many unnecessary parts of it.</dd>
-      <dt>What I decided vs what AI built</dt>
-      <dd>The prompt that I gave to Claude to create the idea that would help me out in school. I also went through the site and had Claude fix any mistakes or things that I didn't like with the site. AI built my idea and made any changes that I requested it to.</dd>
-    </dl>
+    <div class="section-head"><span class="num">03</span><h2>Did it work?</h2></div>
+    <div class="result-grid">
+      <div class="result-card">
+        <h3>How I used it</h3>
+        <p>I used it over the break to help strengthen my understanding of statistical theory in the units we are currently studying.</p>
+      </div>
+      <div class="result-card">
+        <h3>Did it fix the problem? How do I know</h3>
+        <p>I believe it is fixing the problem. We haven't had a quiz or exam in class since I started using it, so I can't point to a grade yet, but the quizzes on the site have boosted my confidence, and I am able to engage more with the in-class content because I understand the theory better.</p>
+      </div>
+      <div class="result-card">
+        <h3>Tested by Aiden, and what I changed</h3>
+        <p>I changed the layout of my home page because he said there were too many unnecessary parts of it.</p>
+      </div>
+      <div class="result-card">
+        <h3>What I decided vs what AI built</h3>
+        <p>The prompt that I gave to Claude to create the idea that would help me out in school. I also went through the site and had Claude fix any mistakes or things that I didn't like with the site. AI built my idea and made any changes that I requested it to.</p>
+      </div>
+    </div>
   </section>
 </main>
 
