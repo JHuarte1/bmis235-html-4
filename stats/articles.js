@@ -8,6 +8,7 @@
 
    Fields:
      id, unit, topic, title, dek (the subtitle), minutes (reading time)
+     helps         – one line on the home page: why this unit should help
      concepts      – the theory words the article teaches
      body          – the article itself, as HTML
      widget        – optional: "clt" or "ci" adds an interactive simulation
@@ -24,6 +25,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "describing-data",
+  helps: "Shows why the mean and median disagree and what standard deviation really measures, so I can pick the right summary on concept questions.",
   unit: 1,
   topic: "Describing Data",
   title: "The 28-Minute Promise That Made Customers Angry",
@@ -89,6 +91,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "probability",
+  helps: "Untangles P(A | B) vs. P(B | A) and independent vs. mutually exclusive, two classic multiple-choice traps.",
   unit: 2,
   topic: "Probability",
   title: "The Fraud Alert That Was Wrong 91% of the Time",
@@ -157,6 +160,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "random-variables",
+  helps: "Explains what expected value means and when the binomial model's assumptions hold, not just how to plug into np.",
   unit: 3,
   topic: "Random Variables & the Binomial",
   title: "Why Airlines Sell More Seats Than They Have",
@@ -232,6 +236,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "normal-distribution",
+  helps: "Builds intuition for z-scores and area as probability, so I can reason about normal questions without a table.",
   unit: 4,
   topic: "The Normal Distribution",
   title: "How a Coffee Roaster Decides How Much Coffee to Give Away",
@@ -294,6 +299,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "sampling-distributions",
+  helps: "Makes the difference between the data and the sampling distribution click, the idea every later unit depends on.",
   unit: 5,
   topic: "Sampling Distributions & the CLT",
   title: "How 400 Receipts Told a CFO the Truth About 2 Million Customers",
@@ -368,6 +374,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "confidence-intervals",
+  helps: "Drills the correct way to interpret \"95% confident,\" one of the most common theory questions on exams.",
   unit: 6,
   topic: "Confidence Intervals",
   title: "\"62%, Plus or Minus 4.8\": What a Product Survey Really Promises",
@@ -442,6 +449,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "hypothesis-testing",
+  helps: "Pins down what a p-value is and isn't, and what Type I and Type II errors mean in a real decision.",
   unit: 7,
   topic: "Hypothesis Testing",
   title: "The Checkout Button Test That Taught a Startup Humility",
@@ -518,6 +526,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "comparing-groups",
+  helps: "Teaches when a study can show cause and effect, and how the study design decides which test to use.",
   unit: 8,
   topic: "Comparing Two Groups",
   title: "Did the Sales Training Work, or Did December Just Happen?",
@@ -583,6 +592,7 @@ const ARTICLES = [
 /* ------------------------------------------------------------------ */
 {
   id: "regression",
+  helps: "Separates correlation from causation and explains what the slope and R² actually say.",
   unit: 9,
   topic: "Correlation & Regression",
   title: "The Marketing Budget That Was Really Following the Weather",

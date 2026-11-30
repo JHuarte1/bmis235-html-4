@@ -17,26 +17,26 @@ function esc(s) {
 
 /* ---------------------------- HOME PAGE ---------------------------- */
 function renderHome() {
-  const grid = document.getElementById("grid");
-  if (!grid) return;
+  const list = document.getElementById("tools");
+  if (!list) return;
   const progress = loadProgress();
   let done = 0;
-
-  grid.innerHTML = ARTICLES.map(a => {
+  list.innerHTML = ARTICLES.map(a => {
     const p = progress[a.id];
     if (p) done++;
-    const badge = p ? `<span class="badge done">✓ Quiz ${p.score}/${p.total}</span>` : `<span>${a.minutes} min read</span>`;
+    const badge = p ? `<span class="badge done">✓ Quiz ${p.score}/${p.total}</span>` : `<span class="badge">${a.minutes} min</span>`;
     return `
-      <a class="card" href="article.html?id=${a.id}">
-        <div class="meta"><span class="unit">Unit ${a.unit} · ${esc(a.topic)}</span>${badge}</div>
-        <h2>${esc(a.title)}</h2>
-        <p>${esc(a.dek)}</p>
-        <div class="tags">${a.concepts.map(c => `<span class="tag">${esc(c)}</span>`).join("")}</div>
-      </a>`;
+      <li class="tool">
+        <span class="unit-badge">${a.unit}</span>
+        <div>
+          <div class="tool-meta"><span class="unit">${esc(a.topic)}</span>${badge}</div>
+          <a href="article.html?id=${a.id}">${esc(a.title)}</a>
+          <p>${esc(a.helps)}</p>
+        </div>
+      </li>`;
   }).join("");
-
   document.getElementById("progressFill").style.width = (done / ARTICLES.length * 100) + "%";
-  document.getElementById("progressText").textContent = `${done} of ${ARTICLES.length} units quizzed`;
+  document.getElementById("progressText").textContent = `${done} of ${ARTICLES.length} quizzes done`;
 }
 
 /* --------------------------- ARTICLE PAGE -------------------------- */
@@ -93,7 +93,9 @@ function renderArticle() {
   renderQuiz(a);
   if (a.widget === "clt") cltWidget(document.getElementById("widget"));
   if (a.widget === "ci") ciWidget(document.getElementById("widget"));
-  window.scrollTo(0, 0);
+  // links ending in #widget jump straight to the simulation
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
 }
 
 // show answer choices in a random order so the right answer isn't always in the same spot
